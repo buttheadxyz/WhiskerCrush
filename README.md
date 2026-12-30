@@ -40,4 +40,4 @@ Refunds for App Store purchases are handled by Apple: <https://reportaproblem.ap
 
 ## Privacy
 
-Read our [Privacy Policy](privacy.html).
+Read our https://buttheadxyz.github.io/WhiskerCrush/privacy
