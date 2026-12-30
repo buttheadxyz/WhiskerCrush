@@ -4,7 +4,7 @@ title: Whisker Crush – Support
 
 # Whisker Crush Support
 
-Need help, found a bug or have an idea? Email **d9137166@gmail.com@example.com** and we'll get back to you as soon as we can.
+Need help, found a bug or have an idea? Email **d9137166@gmail.com** and we'll get back to you as soon as we can.
 
 When you write, please include:
 - your iPhone model and iOS version (iOS **Settings → General → About**)
